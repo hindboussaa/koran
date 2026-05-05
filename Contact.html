@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>القرآن الكريم</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Arabic Font -->
+<link href="https://fonts.googleapis.com/css2?family=Amiri&display=swap" rel="stylesheet">
+
+<style>
+/* BODY */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #efefed;
+  background-image: url('pat.jpg');
+  background-repeat: repeat;
+  background-size: 300px;
+}
+
+
+/* NAVBAR FLEXIBLE */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #d1c15a;
+  padding: 10px 20px;
+  border-radius: 30px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  max-width: 900px;
+  margin: 15px auto;
+  flex-wrap: nowrap; /* prevent wrapping */
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 1; /* allow slight shrinking */
+  min-width: 0;   /* allow content to shrink properly */
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.site-title {
+  font-size: 18px;
+  font-weight: bold;
+  direction: rtl;
+  font-family: 'Amiri', serif;
+  color: #111;
+  white-space: nowrap; /* prevent wrapping */
+  text-overflow: ellipsis; /* add ... if too long */
+  overflow: hidden;
+}
+
+.back-home {
+  background: #d1c15a;
+  color: #111;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+  white-space: nowrap; /* prevent wrapping */
+  flex-shrink: 0; /* do not shrink button */
+  transition: 0.3s;
+}
+
+/* MOBILE ADJUSTMENTS */
+@media (max-width: 500px) {
+  .navbar {
+    padding: 8px 12px;
+  }
+  .logo img {
+    width: 40px;
+    height: 40px;
+  }
+  .site-title {
+    font-size: 16px;
+  }
+  .back-home {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+}
+
+
+/* CONTACT */
+.contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+.contact-box {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.contact-box h2 {
+  margin-bottom: 10px;
+}
+
+.contact-box p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.contact-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-box input,
+.contact-box textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+}
+
+.contact-box input:focus,
+.contact-box textarea:focus {
+  border-color: #d1c15a;
+  box-shadow: 0 0 5px rgba(209,193,90,0.5);
+}
+
+.contact-box button {
+  background: #d1c15a;
+  border: none;
+  padding: 12px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-box button:hover {
+  background: #b8aa4d;
+  transform: scale(1.05);
+}
+
+.contact-info {
+  margin-top: 25px;
+  font-size: 14px;
+  color: #444;
+}
+
+
+
+
+
+
+/* FOOTER */
+.footer {
+  background: #d1c15a;
+  color: #0f0f0f;
+  margin-top: 40px;
+  padding-top: 30px;
+  padding-bottom: 10px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  padding: 30px 20px;
+}
+
+.footer-logo, .footer-section {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.footer-logo:hover, .footer-section:hover {
+  transform: translateY(-5px);
+}
+
+.footer-logo img {
+  width: 60px;
+  border-radius: 50%;
+  margin-bottom: 12px;
+}
+
+.footer-section h4 {
+  margin-bottom: 15px;
+}
+
+.footer-section a {
+  display: block;
+  margin: 6px 0;
+  font-size: 14px;
+  color: #0d0d0d;
+  text-decoration: none;
+}
+
+.footer-section a:hover {
+  transform: translateX(5px);
+}
+
+.footer-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-section input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+.footer-section button {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: black;
+  color: white;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
+}
+
+/* MOBILE */
+@media (max-width: 500px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .logo {
+    justify-content: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <div class="logo">
+    <img src="download.jpg" alt="Logo">
+    <span class="site-title">ٱلْقُرْآنُ ٱلْكَرِيمُ</span>
+  </div>
+
+  <a href="inde.html" class="back-home">← Back Home</a>
+</div>
+
+<!-- CONTACT -->
+<div class="contact-container">
+  <div class="contact-box">
+    <h2>Contact Us</h2>
+    <p>Have questions or feedback? Send us a message.</p>
+
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="4" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <div class="contact-info">
+      <p>Email: supportQuranKarim@gmail.co.uk</p>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <div class="footer-container">
+
+    <div class="footer-logo">
+      <img src="download.jpg" alt="">
+      <p>Read, listen, and understand the Quran with ease.</p>
+    </div>
+
+    <div class="footer-section">
+      <h4>Quick Links</h4>
+      <a href="#">Home</a>
+      <a href="#">Surah</a>
+      <a href="#">Donate</a>
+      <a href="#">Contact</a>
+      <a href="About.html">About Us</a>
+      <a href="Privacy.html">Privacy Policy</a>
+    </div>
+
+    <div class="footer-section">
+      <h4>Follow Us</h4>
+      <div class="social">
+        <a href="#">Facebook</a>
+        <a href="#">YouTube</a>
+        <a href="#">Instagram</a>
+      </div>
+    </div>
+
+    <div class="footer-section">
+      <h4>Newsletter</h4>
+      <p>Get daily reminders to read the Quran 🌙</p>
+      <form>
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 القرآن الكريم | All rights reserved By Taboussaat
+  </div>
+</div>
+
+</body>
+</html>

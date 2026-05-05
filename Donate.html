@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>القرآن الكريم - Donate</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Favicon -->
+<link rel="icon" href="download.jpg" type="image/jpeg">
+
+<!-- Font Awesome for social icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<!-- Arabic Font -->
+<link href="https://fonts.googleapis.com/css2?family=Amiri&display=swap" rel="stylesheet">
+
+<style>
+  /* GENERAL STYLES */
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #efefed;
+    background-image: url('pat.jpg');
+    background-repeat: repeat;
+    background-size: 300px;
+    scroll-behavior: smooth;
+  }
+
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  /* NAVBAR */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #d1c15a;
+    padding: 12px 20px;
+    border-radius: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    max-width: 900px;
+    margin: 15px auto;
+    flex-wrap: wrap;
+  }
+
+  /* Logo + title */
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .logo img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    transition: 0.3s;
+  }
+
+  .logo img:hover {
+    transform: scale(1.1);
+  }
+
+  /* Arabic title */
+  .site-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #111;
+    direction: rtl;
+    font-family: 'Amiri', serif;
+  }
+
+ .back-home {
+  background: #d1c15a;
+  color: #111;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+ /* MOBILE RESPONSIVE */
+@media (max-width: 500px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .back-home {
+    width: 100%;  /* full width on mobile */
+    text-align: center;
+  }
+}
+
+  /* DONATE SECTION */
+  .donate-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    padding: 20px;
+  }
+
+  .donate-box {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    max-width: 400px;
+    width: 100%;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+  }
+
+  .donate-box:hover {
+    transform: scale(1.02);
+  }
+
+  .donate-box h2 {
+    margin-bottom: 10px;
+  }
+
+  .donate-box p {
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 25px;
+  }
+
+  .donate-btn {
+    display: inline-block;
+    background: #d1c15a;
+    color: #0c0c0c;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .donate-btn:hover {
+    background: #b8aa4d;
+    transform: scale(1.05);
+  }
+
+  .donate-box small {
+    display: block;
+    margin-top: 20px;
+    font-size: 12px;
+    color: #666;
+  }
+
+  /* FOOTER */
+  .footer {
+    background: #d1c15a;
+    color: #0f0f0f;
+    font-family: Arial, sans-serif;
+    margin-top: 40px;
+    padding-top: 30px;
+    padding-bottom: 10px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    padding: 30px 20px;
+  }
+
+  .footer-logo, .footer-section, .newsletter {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  .footer-logo:hover, .footer-section:hover, .newsletter:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  }
+
+  .footer-logo img {
+    width: 60px;
+    border-radius: 50%;
+    margin-bottom: 12px;
+  }
+
+  .footer-logo p {
+    font-size: 14px;
+    color: #090909;
+  }
+
+  .footer-section h4 {
+    margin-bottom: 15px;
+    color: #060606;
+    font-weight: bold;
+  }
+
+  .footer-section a {
+    display: block;
+    text-decoration: none;
+    color: #0d0d0d;
+    margin: 6px 0;
+    font-size: 14px;
+    transition: 0.3s;
+  }
+
+  .footer-section a:hover {
+    color: #000;
+    transform: translateX(5px);
+  }
+
+  .social a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #100f0f;
+    transition: 0.3s;
+  }
+
+  .social a:hover {
+    color: #000;
+  }
+
+  .footer-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .footer-section input[type="email"] {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    font-size: 14px;
+  }
+
+  .footer-section button {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background: #000;
+    color: #fbf8f8;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+
+  .footer-section button:hover {
+    background: #333;
+  }
+
+  .footer-bottom {
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+    color: #0b0b0b;
+    background: rgba(0,0,0,0.1);
+    border-radius: 0 0 12px 12px;
+  }
+
+  @media (max-width: 600px) {
+    .footer-container {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+    .footer-logo, .footer-section, .newsletter {
+      margin-bottom: 15px;
+    }
+    .navbar {
+      flex-direction: column;
+      gap: 10px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <div class="logo">
+    <img src="download.jpg" alt="Logo">
+    <span class="site-title">ٱلْقُرْآنُ ٱلْكَرِيمُ</span>
+  </div>
+
+  <a href="inde.html" class="back-home">← Back Home</a>
+</div>
+
+<!-- DONATE SECTION -->
+<div class="donate-container">
+  <div class="donate-box">
+    <h2>Support This Project</h2>
+    <p>Your donations help us spread the message of the Qur'an and keep this app running.</p>
+    <a href="https://wa.me/07761815029" class="donate-btn" aria-label="Donate via WhatsApp">Donate Now</a>
+    <small>Secure donation via PayPal or WhatsApp. No account required.</small>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <div class="footer-container">
+
+    <!-- Logo & About -->
+    <div class="footer-logo">
+      <img src="download.jpg" alt="تفسير القرآن">
+      <p>Read, listen, and understand the Quran with ease.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-section">
+      <h4>Quick Links</h4>
+      <a href="#">Home</a>
+      <a href="#">Surah</a>
+      <a href="#">Donate</a>
+      <a href="#">Contact</a>
+      <a href="About.html">About Us</a>
+      <a href="Privacy.html">Privacy Policy</a>
+    </div>
+
+    <!-- Follow / Social -->
+    <div class="footer-section">
+      <h4>Follow Us</h4>
+      <div class="social">
+        <a href="#"><i class="fab fa-facebook-f"></i> Facebook</a>
+        <a href="#"><i class="fab fa-youtube"></i> YouTube</a>
+        <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+      </div>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="footer-section">
+      <h4>Newsletter</h4>
+      <p>Get daily reminders to read the Quran 🌙</p>
+      <form>
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 القرآن الكريم | All rights reserved By Taboussaat
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI";
+  background: #f5f7f6;
+}
+
+.app {
+  text-align: center;
+}
+
+h1 {
+  background: #0b5d4b;
+  color: white;
+  padding: 20px;
+}
+
+select {
+  padding: 10px;
+  margin: 20px;
+}
+
+.ayah {
+  background: white;
+  margin: 10px auto;
+  width: 80%;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.arabic {
+  font-size: 28px;
+  direction: rtl;
+}
+
+.translation {
+  color: #444;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0b5d4b;
+  color: white;
+  padding: 15px 30px;
+}
+
+.logo {
+  margin: 0;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card h3 {
+  margin: 0;
+  color: #0b5d4b;
+}
